@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Sumit Bhaya · @sumit1ntech</title>
+  <desc id="desc">Python, AI agents and machine learning. Moonlight over a forest lake.</desc>
+  <defs>
+    <radialGradient id="sky" cx="77%" cy="68%" r="58%" gradientTransform="translate(0 -0.68) scale(1 2)">
+      <stop stop-color="#56deac"/><stop offset=".32" stop-color="#116163"/>
+      <stop offset=".66" stop-color="#0b293b"/><stop offset="1" stop-color="#0b1523"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#268e82"/><stop offset="1" stop-color="#092335"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0b1523"/><stop offset=".37" stop-color="#0b1523"/><stop offset=".66" stop-color="#0b1523" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="23"/></clipPath>
+    <path id="pine" d="M0 0l-9 25 5-2-10 21 7-3-13 24 9-3-14 24 22-5v12h6V81l22 5-14-24 9 3L7 41l7 3L4 23l5 2Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 35) scale(.65)"/>
+      <use xlink:href="#pine" transform="translate(20 10) scale(.96)"/>
+      <use xlink:href="#pine" transform="translate(41 40) scale(.6)"/>
+      <use xlink:href="#pine" transform="translate(60 0) scale(1.1)"/>
+      <use xlink:href="#pine" transform="translate(86 25) scale(.8)"/>
+    </g>
+    <path id="star" d="M0-7 1.4-1.4 7 0 1.4 1.4 0 7-1.4 1.4-7 0-1.4-1.4Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#sky)"/>
+    <g fill="#caffea">
+      <use xlink:href="#star" x="616" y="83"/><use xlink:href="#star" x="819" y="48"/>
+      <use xlink:href="#star" x="1057" y="67"/><use xlink:href="#star" x="1147" y="24"/>
+      <path stroke="#aaffdf" stroke-width="3" stroke-linecap="round" d="M542 34h0M576 123h0M604 169h0M645 51h0M692 85h0M718 30h0M774 67h0M802 112h0M863 83h0M905 23h0M968 38h0M1008 92h0M1039 19h0M1092 50h0M1168 72h0"/>
+      <path d="M663 66l91-43-88 46Z" opacity=".6"/>
+      <circle cx="928" cy="120" r="89" opacity=".055"/>
+      <circle cx="928" cy="120" r="70" opacity=".1"/>
+      <circle cx="928" cy="120" r="54"/>
+    </g>
+    <path fill="#327e79" d="M590 202 727 131 808 165 865 139 940 177 987 154 1064 188V211H590Z"/>
+    <path fill="#155361" d="m531 209 100-73 35 14 78-62 22 17 10-2 69 63 18-5 77 50H531ZM926 211l92-84 20 10 58-49 104 60v63Z"/>
+    <path fill="#58b89f" d="m744 88 22 17 10-2 69 63-72-47-5 7-17-19-15 7ZM1018 127l-9 24-7-3-34 26ZM1096 88l-11 24-10-2-22 14Z"/>
+    <path fill="#0b3546" d="m502 182 114-25 38 10 41-27 83 38 31-4 92 38H502ZM949 211l83-45 25 3 68-50 75 37v55Z"/>
+    <rect y="210" width="1200" height="90" fill="url(#lake)"/>
+    <path stroke="#a4ffd6" opacity=".72" stroke-linecap="round" stroke-width="3" d="M864 211h128m-105 6h81m-61 6h54m-67 7h44m-18 7h42m-52 9h26m-37 10h23m2 10h16m-26 13h12"/>
+    <path stroke="#60cbb4" opacity=".45" stroke-width="2" d="M805 226h64m-112 10h72m3 15h45m110-29h58m-81 16h46m-45 28h35m-153 12h35"/>
+    <g fill="#0a2435">
+      <use xlink:href="#grove" transform="translate(630 146) scale(.74)"/>
+      <use xlink:href="#grove" transform="translate(705 167) scale(.53)"/>
+      <use xlink:href="#grove" transform="translate(760 186) scale(.31)"/>
+      <use xlink:href="#grove" transform="translate(1030 185) scale(.31)"/>
+      <use xlink:href="#grove" transform="translate(1065 153) scale(.7)"/>
+      <path d="M500 188 713 199 806 212 853 216H500ZM997 215l110-20 93-12v32Z"/>
+    </g>
+    <g fill="#081522">
+      <use xlink:href="#grove" transform="translate(482 83) scale(2.25)"/>
+      <use xlink:href="#grove" transform="translate(665 200) scale(.89)"/>
+      <use xlink:href="#grove" transform="translate(1053 163) scale(1.17)"/>
+      <use xlink:href="#grove" transform="translate(1140 52) scale(2.55)"/>
+      <path d="M0 186 652 218 768 265 807 268 860 300H0ZM974 300l88-43 54-18 84-28v89Z"/>
+    </g>
+    <rect width="1200" height="300" fill="url(#shade)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="m58 54 12 10-12 10m19 0h16" fill="none" stroke="#64edb6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="110" y="73" fill="#64edb6" font-family="ui-monospace, Menlo, monospace" font-size="24" letter-spacing="1.5">sumit1ntech</text>
+      <text x="51" y="172" fill="#f4f9ff" font-size="84" font-weight="700" letter-spacing="-3">Sumit Bhaya</text>
+      <text x="56" y="236" fill="#c0d2e1" font-size="27">Python  ·  AI agents  ·  Machine learning</text>
+    </g>
+  </g>
+</svg>
