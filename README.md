@@ -1,20 +1,16 @@
-<img src="./profile.svg" width="100%" alt="Sumit Bhaya (@sumit1ntech) — Python, AI agents and machine learning">
-
 <h1 align="center">
   <img src="https://cdn.simpleicons.org/github/white" width="35" />
   𝗪𝗲𝗹𝗰𝗼𝗺𝗲 𝘁𝗼 𝗠𝘆 𝗚𝗶𝘁𝗛𝘂𝗯!
 </h1>
+<img src="./profile.svg" width="100%" alt="Sumit Bhaya (@sumit1ntech) — Python, AI agents and machine learning">
+
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Engineer+%F0%9F%A4%96;Building+AI+Agents+%26+LLM+Applications+%F0%9F%A7%A0;Exploring+Cybersecurity+%F0%9F%94%90;Learning%2C+Building+%26+Breaking+Things+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
-
-<h2>
-  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44b.svg" width="24" height="24" />
-  𝙃𝙞, 𝙄'𝙢 𝙎𝙪𝙢𝙞𝙩
-</h2>
 
 I'm a **𝗕𝗖𝗔 𝟮𝗻𝗱-𝘆𝗲𝗮𝗿** student passionate about building software and exploring the world of **𝗔𝗿𝘁𝗶𝗳𝗶𝗰𝗶𝗮𝗹 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 𝗮𝗻𝗱 𝗠𝗮𝗰𝗵𝗶𝗻𝗲 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴**, and
 right now i am currently focused on strengthening my programming fundamentals and learning how to build practical **𝗔𝗜 𝗮𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻𝘀 𝗮𝗻𝗱 𝗔𝗜 𝗮𝗴𝗲𝗻𝘁𝘀**.
