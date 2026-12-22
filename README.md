@@ -1,7 +1,4 @@
-<h1 align="center">
-  <img src="https://cdn.simpleicons.org/github/white" width="35" />
-  𝗪𝗲𝗹𝗰𝗼𝗺𝗲 𝘁𝗼 𝗠𝘆 𝗚𝗶𝘁𝗛𝘂𝗯!
-</h1>
+<h1 align="center">⚡ 𝘾𝙤𝙙𝙚. 𝘾𝙧𝙚𝙖𝙩𝙚. 𝙀𝙫𝙤𝙡𝙫𝙚.</h1>
 <img src="./profile.svg" width="100%" alt="Sumit Bhaya (@sumit1ntech) — Python, AI agents and machine learning">
 
 
