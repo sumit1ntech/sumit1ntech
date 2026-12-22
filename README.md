@@ -1,5 +1,5 @@
 <h1 align="center">⚡ 𝘾𝙤𝙙𝙚. 𝘾𝙧𝙚𝙖𝙩𝙚. 𝙀𝙫𝙤𝙡𝙫𝙚.</h1>
-<img src="./profile.svg" width="100%" alt="Sumit Bhaya (@sumit1ntech) — Python, AI agents and machine learning">
+<img src="./profile.svg?v=2" width="100%" alt="Sumit Bhaya (@sumit1ntech) — Python, AI agents and machine learning">
 
 
 
